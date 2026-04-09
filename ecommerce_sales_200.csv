@@ -1,0 +1,201 @@
+Order_ID,Customer_ID,Customer_Name,Product,Category,Quantity,Price,Order_Date,City
+1001,C004,Priya,SSD Drive,Electronics,3,6500,2026-02-01,Chennai
+1002,C005,Vikram,Webcam,Electronics,1,2800,2026-03-17,Kolkata
+1003,C002,Sneha,Mobile,Electronics,2,20000,2026-01-30,Ahmedabad
+1004,C020,Swati,Smart TV,Electronics,2,45000,2026-04-02,Ahmedabad
+1005,C014,Pooja,T-Shirt,Fashion,3,599,2026-01-01,Delhi
+1006,C014,Pooja,Book - Finance,Books,2,500,2026-01-28,Pune
+1007,C004,Priya,Keyboard,Electronics,1,2200,2026-02-15,Pune
+1008,C020,Swati,Book - Python,Books,4,450,2026-03-10,Mumbai
+1009,C013,Rohan,Smart TV,Electronics,3,45000,2026-03-22,Surat
+1010,C012,Nisha,Cap,Fashion,1,400,2026-01-06,Chennai
+1011,C010,Divya,Smart Watch,Electronics,1,12000,2026-02-18,Hyderabad
+1012,C015,Manish,Novel - Fiction,Books,3,350,2026-02-15,Chennai
+1013,C009,Suresh,Bluetooth Speaker,Electronics,2,3500,2026-03-10,Chennai
+1014,C006,Ananya,Water Purifier,Appliances,3,12000,2026-03-23,Ahmedabad
+1015,C008,Meera,Book - Python,Books,2,450,2026-01-05,Pune
+1016,C013,Rohan,Book - Data Science,Books,2,600,2026-03-14,Pune
+1017,C007,Karan,Water Purifier,Appliances,4,12000,2026-01-19,Hyderabad
+1018,C005,Vikram,Cap,Fashion,3,400,2026-03-16,Kolkata
+1019,C019,Deepak,Vacuum Cleaner,Appliances,2,6000,2026-01-18,Ahmedabad
+1020,C016,Kavya,Laptop,Electronics,1,55000,2026-01-20,Delhi
+1021,C014,Pooja,Keyboard,Electronics,4,2200,2026-03-18,Jaipur
+1022,C017,Sanjay,Book - Python,Books,1,450,2026-03-29,Ahmedabad
+1023,C009,Suresh,Book - Data Science,Books,3,600,2026-02-25,Delhi
+1024,C015,Manish,SSD Drive,Electronics,3,6500,2026-03-06,Delhi
+1025,C017,Sanjay,Webcam,Electronics,3,2800,2026-03-23,Ahmedabad
+1026,C020,Swati,Kurta,Fashion,3,800,2026-01-21,Ahmedabad
+1027,C017,Sanjay,Bluetooth Speaker,Electronics,3,3500,2026-03-04,Bangalore
+1028,C004,Priya,Book - Finance,Books,2,500,2026-01-08,Chennai
+1029,C019,Deepak,Mobile,Electronics,4,20000,2026-01-09,Ahmedabad
+1030,C005,Vikram,Sandals,Fashion,4,850,2026-03-12,Delhi
+1031,C009,Suresh,Washing Machine,Appliances,2,28000,2026-04-02,Hyderabad
+1032,C013,Rohan,Book - History,Books,4,550,2026-01-16,Chennai
+1033,C008,Meera,Earphones,Electronics,1,999,2026-03-17,Ahmedabad
+1034,C008,Meera,Shoes,Fashion,1,2000,2026-04-01,Bangalore
+1035,C008,Meera,Laptop,Electronics,3,55000,2026-01-10,Ahmedabad
+1036,C008,Meera,Book - History,Books,2,550,2026-03-11,Delhi
+1037,C019,Deepak,Washing Machine,Appliances,4,28000,2026-02-22,Chennai
+1038,C004,Priya,Webcam,Electronics,4,2800,2026-02-15,Kolkata
+1039,C014,Pooja,Refrigerator,Appliances,1,35000,2026-01-08,Kolkata
+1040,C011,Arjun,Smart Watch,Electronics,2,12000,2026-01-25,Ahmedabad
+1041,C015,Manish,Watch,Fashion,2,4000,2026-02-05,Jaipur
+1042,C008,Meera,Gaming Mouse,Electronics,1,1800,2026-01-07,Ahmedabad
+1043,C001,Amit,Smart Watch,Electronics,2,12000,2026-02-22,Jaipur
+1044,C016,Kavya,Watch,Fashion,1,4000,2026-01-22,Kolkata
+1045,C001,Amit,Microwave,Appliances,4,8500,2026-02-06,Kolkata
+1046,C018,Rekha,Air Purifier,Appliances,2,9000,2026-02-07,Chennai
+1047,C002,Sneha,SSD Drive,Electronics,3,6500,2026-01-08,Bangalore
+1048,C019,Deepak,Air Purifier,Appliances,1,9000,2026-03-07,Mumbai
+1049,C006,Ananya,Bluetooth Speaker,Electronics,1,3500,2026-03-28,Chennai
+1050,C013,Rohan,Bluetooth Speaker,Electronics,2,3500,2026-03-16,Surat
+1051,C002,Sneha,Keyboard,Electronics,3,2200,2026-02-03,Chennai
+1052,C011,Arjun,Sunglasses,Fashion,4,1200,2026-01-17,Hyderabad
+1053,C015,Manish,Book - Data Science,Books,1,600,2026-02-28,Surat
+1054,C019,Deepak,Mobile,Electronics,2,20000,2026-03-06,Hyderabad
+1055,C005,Vikram,Book - Data Science,Books,2,600,2026-02-17,Hyderabad
+1056,C006,Ananya,Microwave,Appliances,1,8500,2026-03-27,Ahmedabad
+1057,C010,Divya,Tablet,Electronics,3,18000,2026-01-15,Mumbai
+1058,C018,Rekha,Sunglasses,Fashion,3,1200,2026-03-19,Chennai
+1059,C011,Arjun,Sandals,Fashion,3,850,2026-03-06,Jaipur
+1060,C009,Suresh,Mobile,Electronics,4,20000,2026-02-05,Bangalore
+1061,C001,Amit,Novel - Fiction,Books,3,350,2026-01-21,Jaipur
+1062,C018,Rekha,Refrigerator,Appliances,1,35000,2026-01-10,Delhi
+1063,C018,Rekha,Earphones,Electronics,2,999,2026-02-25,Delhi
+1064,C002,Sneha,Novel - Mystery,Books,1,300,2026-02-15,Chennai
+1065,C008,Meera,Earphones,Electronics,4,999,2026-03-21,Delhi
+1066,C008,Meera,Kurta,Fashion,4,800,2026-01-04,Delhi
+1067,C011,Arjun,Washing Machine,Appliances,3,28000,2026-01-21,Mumbai
+1068,C013,Rohan,Gaming Mouse,Electronics,2,1800,2026-01-26,Jaipur
+1069,C012,Nisha,Book - ML,Books,2,750,2026-01-04,Chennai
+1070,C013,Rohan,Book - Finance,Books,1,500,2026-02-05,Pune
+1071,C017,Sanjay,Vacuum Cleaner,Appliances,1,6000,2026-01-15,Hyderabad
+1072,C006,Ananya,Book - Python,Books,1,450,2026-03-18,Kolkata
+1073,C012,Nisha,Self Help Book,Books,1,400,2026-02-19,Surat
+1074,C007,Karan,Book - Python,Books,4,450,2026-01-01,Ahmedabad
+1075,C018,Rekha,Handbag,Fashion,4,2500,2026-01-09,Pune
+1076,C020,Swati,Book - Data Science,Books,3,600,2026-03-06,Hyderabad
+1077,C014,Pooja,Self Help Book,Books,3,400,2026-03-12,Delhi
+1078,C007,Karan,Water Purifier,Appliances,2,12000,2026-03-20,Surat
+1079,C010,Divya,Refrigerator,Appliances,3,35000,2026-02-06,Chennai
+1080,C014,Pooja,Book - History,Books,4,550,2026-02-26,Chennai
+1081,C017,Sanjay,Air Purifier,Appliances,1,9000,2026-02-06,Ahmedabad
+1082,C020,Swati,Book - Data Science,Books,2,600,2026-03-28,Hyderabad
+1083,C008,Meera,Kurta,Fashion,1,800,2026-01-06,Chennai
+1084,C016,Kavya,Gaming Mouse,Electronics,4,1800,2026-03-22,Surat
+1085,C007,Karan,Electric Kettle,Appliances,4,1200,2026-02-01,Delhi
+1086,C001,Amit,Keyboard,Electronics,2,2200,2026-01-23,Ahmedabad
+1087,C015,Manish,Smart TV,Electronics,2,45000,2026-01-16,Jaipur
+1088,C005,Vikram,Vacuum Cleaner,Appliances,4,6000,2026-03-20,Ahmedabad
+1089,C014,Pooja,Air Purifier,Appliances,4,9000,2026-02-27,Hyderabad
+1090,C008,Meera,Book - History,Books,2,550,2026-02-05,Jaipur
+1091,C003,Rahul,Book - ML,Books,3,750,2026-02-12,Pune
+1092,C018,Rekha,Tablet,Electronics,2,18000,2026-01-30,Kolkata
+1093,C005,Vikram,Running Shoes,Fashion,4,3500,2026-02-22,Pune
+1094,C018,Rekha,Water Purifier,Appliances,1,12000,2026-01-27,Kolkata
+1095,C013,Rohan,Bluetooth Speaker,Electronics,4,3500,2026-03-03,Bangalore
+1096,C012,Nisha,Self Help Book,Books,4,400,2026-03-10,Ahmedabad
+1097,C020,Swati,T-Shirt,Fashion,2,599,2026-02-04,Kolkata
+1098,C016,Kavya,Keyboard,Electronics,3,2200,2026-03-27,Kolkata
+1099,C006,Ananya,Air Purifier,Appliances,1,9000,2026-02-20,Surat
+1100,C019,Deepak,Mobile,Electronics,4,20000,2026-01-18,Jaipur
+1101,C006,Ananya,Headphones,Electronics,4,1500,2026-02-11,Chennai
+1102,C015,Manish,Novel - Mystery,Books,4,300,2026-02-05,Kolkata
+1103,C009,Suresh,Gaming Mouse,Electronics,1,1800,2026-03-11,Bangalore
+1104,C012,Nisha,Sandals,Fashion,1,850,2026-03-25,Bangalore
+1105,C001,Amit,Saree,Fashion,1,1500,2026-03-21,Delhi
+1106,C008,Meera,T-Shirt,Fashion,1,599,2026-03-14,Chennai
+1107,C015,Manish,Novel - Mystery,Books,2,300,2026-03-19,Surat
+1108,C004,Priya,Sunglasses,Fashion,1,1200,2026-03-16,Bangalore
+1109,C010,Divya,Water Purifier,Appliances,2,12000,2026-01-10,Surat
+1110,C008,Meera,SSD Drive,Electronics,3,6500,2026-03-29,Surat
+1111,C004,Priya,Earphones,Electronics,4,999,2026-03-26,Pune
+1112,C003,Rahul,Book - Python,Books,4,450,2026-03-04,Mumbai
+1113,C014,Pooja,Book - History,Books,2,550,2026-02-25,Delhi
+1114,C017,Sanjay,Book - History,Books,4,550,2026-02-25,Surat
+1115,C009,Suresh,Book - ML,Books,1,750,2026-02-05,Jaipur
+1116,C008,Meera,Water Purifier,Appliances,3,12000,2026-01-04,Jaipur
+1117,C011,Arjun,T-Shirt,Fashion,2,599,2026-02-15,Hyderabad
+1118,C011,Arjun,Book - Finance,Books,1,500,2026-03-08,Chennai
+1119,C003,Rahul,Cap,Fashion,4,400,2026-03-04,Ahmedabad
+1120,C008,Meera,Electric Kettle,Appliances,4,1200,2026-01-03,Mumbai
+1121,C010,Divya,Watch,Fashion,2,4000,2026-02-09,Surat
+1122,C012,Nisha,Vacuum Cleaner,Appliances,4,6000,2026-03-12,Pune
+1123,C012,Nisha,Microwave,Appliances,3,8500,2026-02-02,Chennai
+1124,C004,Priya,Handbag,Fashion,1,2500,2026-03-10,Delhi
+1125,C007,Karan,Cap,Fashion,4,400,2026-02-05,Surat
+1126,C017,Sanjay,Book - Data Science,Books,2,600,2026-02-07,Chennai
+1127,C012,Nisha,Sunglasses,Fashion,1,1200,2026-04-01,Ahmedabad
+1128,C005,Vikram,Book - Python,Books,1,450,2026-03-12,Hyderabad
+1129,C005,Vikram,Mixer Grinder,Appliances,1,4500,2026-03-15,Hyderabad
+1130,C016,Kavya,Electric Kettle,Appliances,3,1200,2026-01-24,Bangalore
+1131,C009,Suresh,Mixer Grinder,Appliances,1,4500,2026-02-21,Jaipur
+1132,C003,Rahul,Tablet,Electronics,2,18000,2026-03-14,Hyderabad
+1133,C003,Rahul,Running Shoes,Fashion,4,3500,2026-03-19,Surat
+1134,C020,Swati,Jeans,Fashion,4,1200,2026-02-27,Jaipur
+1135,C010,Divya,Microwave,Appliances,1,8500,2026-03-20,Mumbai
+1136,C007,Karan,Sunglasses,Fashion,1,1200,2026-01-21,Chennai
+1137,C006,Ananya,Tablet,Electronics,1,18000,2026-02-22,Jaipur
+1138,C020,Swati,Microwave,Appliances,1,8500,2026-01-30,Hyderabad
+1139,C010,Divya,Mixer Grinder,Appliances,2,4500,2026-02-03,Surat
+1140,C007,Karan,Mixer Grinder,Appliances,2,4500,2026-03-24,Delhi
+1141,C009,Suresh,Running Shoes,Fashion,1,3500,2026-01-22,Hyderabad
+1142,C020,Swati,Book - History,Books,1,550,2026-03-01,Hyderabad
+1143,C013,Rohan,Book - History,Books,4,550,2026-01-11,Surat
+1144,C002,Sneha,Vacuum Cleaner,Appliances,3,6000,2026-01-04,Mumbai
+1145,C008,Meera,Webcam,Electronics,3,2800,2026-03-15,Bangalore
+1146,C006,Ananya,Electric Kettle,Appliances,3,1200,2026-01-24,Surat
+1147,C014,Pooja,Mixer Grinder,Appliances,4,4500,2026-02-14,Kolkata
+1148,C011,Arjun,Book - Data Science,Books,2,600,2026-02-12,Kolkata
+1149,C016,Kavya,Self Help Book,Books,1,400,2026-02-28,Mumbai
+1150,C011,Arjun,Novel - Mystery,Books,1,300,2026-02-21,Ahmedabad
+1151,C001,Amit,Water Purifier,Appliances,1,12000,2026-01-25,Ahmedabad
+1152,C012,Nisha,Electric Kettle,Appliances,1,1200,2026-01-27,Hyderabad
+1153,C018,Rekha,Sunglasses,Fashion,4,1200,2026-03-31,Jaipur
+1154,C004,Priya,Webcam,Electronics,2,2800,2026-04-01,Delhi
+1155,C010,Divya,Smart TV,Electronics,4,45000,2026-01-12,Chennai
+1156,C004,Priya,Mixer Grinder,Appliances,2,4500,2026-03-05,Hyderabad
+1157,C017,Sanjay,Self Help Book,Books,4,400,2026-03-02,Chennai
+1158,C015,Manish,Watch,Fashion,2,4000,2026-03-18,Ahmedabad
+1159,C005,Vikram,Headphones,Electronics,4,1500,2026-02-13,Ahmedabad
+1160,C009,Suresh,Headphones,Electronics,3,1500,2026-03-17,Surat
+1161,C016,Kavya,T-Shirt,Fashion,4,599,2026-02-14,Pune
+1162,C018,Rekha,Electric Kettle,Appliances,3,1200,2026-01-25,Chennai
+1163,C019,Deepak,Washing Machine,Appliances,4,28000,2026-01-06,Pune
+1164,C016,Kavya,Water Purifier,Appliances,2,12000,2026-03-05,Bangalore
+1165,C005,Vikram,Book - Data Science,Books,4,600,2026-01-13,Ahmedabad
+1166,C015,Manish,SSD Drive,Electronics,2,6500,2026-02-22,Delhi
+1167,C003,Rahul,Microwave,Appliances,3,8500,2026-03-21,Kolkata
+1168,C003,Rahul,Self Help Book,Books,3,400,2026-03-22,Jaipur
+1169,C018,Rekha,Bluetooth Speaker,Electronics,1,3500,2026-01-31,Hyderabad
+1170,C008,Meera,Keyboard,Electronics,1,2200,2026-03-23,Mumbai
+1171,C015,Manish,Cap,Fashion,3,400,2026-01-04,Bangalore
+1172,C011,Arjun,Headphones,Electronics,3,1500,2026-02-17,Kolkata
+1173,C005,Vikram,Jeans,Fashion,4,1200,2026-03-14,Delhi
+1174,C006,Ananya,Running Shoes,Fashion,4,3500,2026-03-21,Chennai
+1175,C016,Kavya,Saree,Fashion,4,1500,2026-03-23,Hyderabad
+1176,C015,Manish,Book - Python,Books,4,450,2026-02-06,Ahmedabad
+1177,C006,Ananya,Gaming Mouse,Electronics,3,1800,2026-03-17,Hyderabad
+1178,C014,Pooja,Book - History,Books,3,550,2026-01-26,Kolkata
+1179,C016,Kavya,Smart Watch,Electronics,4,12000,2026-03-15,Pune
+1180,C019,Deepak,Book - Finance,Books,1,500,2026-03-26,Kolkata
+1181,C009,Suresh,Bluetooth Speaker,Electronics,1,3500,2026-03-19,Jaipur
+1182,C010,Divya,Jacket,Fashion,3,2200,2026-01-29,Chennai
+1183,C020,Swati,Novel - Fiction,Books,1,350,2026-03-22,Bangalore
+1184,C010,Divya,Refrigerator,Appliances,3,35000,2026-04-04,Delhi
+1185,C003,Rahul,Novel - Mystery,Books,4,300,2026-01-23,Chennai
+1186,C005,Vikram,Book - Finance,Books,2,500,2026-02-02,Jaipur
+1187,C010,Divya,Book - Data Science,Books,4,600,2026-01-10,Delhi
+1188,C008,Meera,Vacuum Cleaner,Appliances,1,6000,2026-02-20,Bangalore
+1189,C009,Suresh,Gaming Mouse,Electronics,3,1800,2026-03-28,Hyderabad
+1190,C019,Deepak,Vacuum Cleaner,Appliances,1,6000,2026-03-28,Chennai
+1191,C016,Kavya,Bluetooth Speaker,Electronics,3,3500,2026-03-20,Chennai
+1192,C003,Rahul,Microwave,Appliances,4,8500,2026-01-15,Delhi
+1193,C002,Sneha,Headphones,Electronics,4,1500,2026-01-15,Mumbai
+1194,C008,Meera,Watch,Fashion,4,4000,2026-02-17,Ahmedabad
+1195,C014,Pooja,Watch,Fashion,1,4000,2026-03-04,Surat
+1196,C014,Pooja,Book - Python,Books,3,450,2026-01-28,Jaipur
+1197,C015,Manish,Handbag,Fashion,1,2500,2026-03-29,Pune
+1198,C018,Rekha,Book - Python,Books,4,450,2026-02-05,Chennai
+1199,C004,Priya,Mixer Grinder,Appliances,2,4500,2026-03-24,Surat
+1200,C001,Amit,Earphones,Electronics,2,999,2026-01-17,Surat
