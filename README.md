@@ -46,10 +46,10 @@ aws-sales-etl/
 ---
 
 ## 📊 Architecture diagram
+<img width="1536" height="1024" alt="AWS Sales Data ETL Pipeline diagram" src="https://github.com/user-attachments/assets/303b8793-b888-4d20-b48b-5909c1de816b" />
 
 ```
 
-<img width="1536" height="1024" alt="AWS Sales Data ETL Pipeline diagram" src="https://github.com/user-attachments/assets/303b8793-b888-4d20-b48b-5909c1de816b" />
 
 ---
 
